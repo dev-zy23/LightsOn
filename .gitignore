@@ -1,0 +1,20 @@
+.DS_Store
+/bin/
+/dist/
+/build/
+/coverage.out
+*.test
+*.prof
+*.trace
+*.log
+
+# Local runtime state
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+/Workspace.json
+/Preferences.json
+/work/
+/tmp/

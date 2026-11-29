@@ -1,0 +1,13 @@
+LightsOn CLI
+Copyright (C) 2026 dev-zy23
+
+The original LightsOn source in this repository is licensed under the GNU
+General Public License, version 3 only (SPDX: GPL-3.0-only). See LICENSE.
+
+This program is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+more details.
+
+Third-party components retain their original copyright and license terms.
+See THIRD-PARTY-LICENSES and licenses/Go-Dependencies.txt.
